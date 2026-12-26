@@ -1,0 +1,10 @@
+title: Kinxia 錦夏行・中國自由行速查筆記
+description: 港澳台與海外旅客赴中國大陸旅遊的精簡速查表：涉外住宿、高鐵、港珠澳大橋、北京故宮／長城與西安兵馬俑避坑清單。
+url: https://yt77227722-tech.github.io
+baseurl: /kinxia-guides
+theme: jekyll-theme-cayman
+lang: zh-TW
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
